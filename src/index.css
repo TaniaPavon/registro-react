@@ -1,0 +1,21 @@
+/* Importar Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos generales opcionales */
+body {
+  @apply bg-gray-100 min-h-screen font-sans m-0;
+}
+
+input {
+  @apply border border-gray-300 rounded-lg p-2 w-full;
+}
+
+input:focus {
+  @apply outline-none ring-2 ring-blue-500;
+}
+
+button {
+  @apply rounded-lg font-bold p-2;
+}
